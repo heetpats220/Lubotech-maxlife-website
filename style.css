@@ -515,9 +515,18 @@ p {
     padding: 27px 25px 23px;
     position: relative;
     min-height: 300px;
-    transition: transform .25s, box-shadow .25s
+    transition: transform .25s, box-shadow .25s;
+    /* display:flex; */
 }
 
+.product-card .image{
+    display:flex;
+    justify-content: space-between;
+    margin: 10px 0px;
+}
+.product-card .image img{
+    width:70%;
+}
 .product-card:nth-child(2n) {
     border-top-color: var(--red)
 }
@@ -529,12 +538,22 @@ p {
 
 .product-number {
     position: absolute;
-    right: 20px;
-    top: 16px;
+    /* right: 20px;
+    top: 16px; */
+    right: 31px;
+    top: 75px;
     color: #e5e9ef;
     font-family: var(--display);
     font-size: 35px;
     font-weight: 700
+}
+
+.product-number img{
+    width:20px;
+}
+
+.product-img img{
+    width:20px;
 }
 
 .product-symbol {
@@ -853,6 +872,101 @@ p {
     box-shadow: 0 7px 20px #0003;
     display:none;
 }
+
+
+.enquiry-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.enquiry-modal.active {
+  display: flex;
+}
+
+.enquiry-modal-content {
+  background: #fff;
+  color: #222;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.enquiry-modal-content h2 {
+  margin: 0 0 8px;
+}
+
+.enquiry-modal-content p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.close-enquiry {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  border: none;
+  background: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+#productEnquiryForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#productEnquiryForm label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+#productEnquiryForm input,
+#productEnquiryForm textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+#productEnquiryForm input[readonly] {
+  background: #f1f1f1;
+}
+
+#productEnquiryForm button[type="submit"] {
+  background: #d71920;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+#productEnquiryForm button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#enquiryStatus {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
 
 @media(max-width:900px) {
     .main-nav {
