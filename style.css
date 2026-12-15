@@ -605,7 +605,7 @@ p {
 }
 
 .product-link {
-    display: inline-flex;
+    /* display: inline-flex;
     gap: 10px;
     align-items: center;
     color: var(--navy);
@@ -613,11 +613,26 @@ p {
     font-weight: 800;
     text-transform: uppercase;
     border-bottom: 1px solid var(--yellow);
-    padding-bottom: 5px
+    padding-bottom: 5px; */
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    /* border-bottom: 1px solid var(--yellow); */
+    padding: 10px;
+    background-color: var(--navy);
+}
+
+.product-link:hover{
+    color:var(--red);
+    cursor:pointer;
 }
 
 .product-link span {
-    color: var(--red);
+    color: var(--yellow);
     font-size: 14px
 }
 
@@ -699,7 +714,8 @@ p {
     padding: 8px 12px;
     font-size: 8px;
     font-weight: 800;
-    letter-spacing: .1em
+    letter-spacing: .1em;
+    display:none;
 }
 
 .contact-section {
@@ -899,6 +915,7 @@ p {
   padding: 30px;
   border-radius: 12px;
   position: relative;
+  font-size:14px;
 }
 
 .enquiry-modal-content h2 {
@@ -933,7 +950,7 @@ p {
 
 #productEnquiryForm input,
 #productEnquiryForm textarea {
-  width: 100%;
+  /* width: 100%; */
   padding: 12px;
   border: 1px solid #ccc;
   border-radius: 6px;
@@ -967,6 +984,20 @@ p {
   font-size: 14px;
 }
 
+.row-form{
+    display:flex;
+    justify-content: space-between;
+}
+
+select#quantity{
+    font-family: var(--font);
+    width: 50%;
+    padding: 6px;
+}
+
+video{
+    width:100%;
+}
 
 @media(max-width:900px) {
     .main-nav {
